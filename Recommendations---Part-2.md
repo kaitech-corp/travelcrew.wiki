@@ -12,12 +12,18 @@ MSRodHRwczovL2ZpcmViYXNlbG9nZ2luZy1wYS5nb29nbGVhcGlzLmNvbS92MS9maXJlbG9nL2xlZ2Fj
 we end up in an undefined state.
 
 ## (cleanup) Remove web, windows, linux, etc.
-Remove:
+Remove dependencies:
 - shared_preferences_linux 2.0.0 (2.0.4 available)
 - shared_preferences_macos 2.0.0 (2.0.2 available)
 - shared_preferences_web 2.0.0 (2.0.3 available)
 - shared_preferences_windows 2.0.0 (2.0.4 available)
 if you don't use them.
+
+## Remove folders
+Remove folders:
+- web
+
+If you don't use it.
 
 ## (bug) Add cached_network_image as a dependency
 `flutter pub add cached_network_image`
