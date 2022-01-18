@@ -19,7 +19,7 @@ Remove dependencies:
 - shared_preferences_windows 2.0.0 (2.0.4 available)
 if you don't use them.
 
-## Remove folders
+## Remove the web folder
 Remove folders:
 - web
 
