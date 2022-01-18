@@ -19,6 +19,16 @@ Remove dependencies:
 - shared_preferences_windows 2.0.0 (2.0.4 available)
 if you don't use them.
 
+Like this:
+
+```
+flutter config --no-enable-web
+flutter config --no-enable-linux-desktop
+flutter config --no-enable-macos-desktop
+flutter config --no-enable-windows-desktop
+flutter config --no-enable-windows-uwp-desktop
+```
+
 ## Remove the web folder
 Remove folders:
 - web
